@@ -221,43 +221,91 @@ All report endpoints below require authentication.
 
 ## Screenshots
 
-The following screenshots are included in the `screenshots/` folder:
+The screenshots below are embedded directly so they can be viewed on the GitHub README page. Make sure the image files are committed in the repository at the exact paths shown.
 
-### Application pages
+### Application Pages
 
-| Screenshot | File |
-|---|---|
-| Login page | `Login_page.png` |
-| Registration page | `SignUp_Page.png` |
-| Dashboard | `MainDashboard.png` |
-| Transactions page | `Transaction_page.png` |
-| Budgets page | `Budgets_page.png` |
-| Goals page | `Goals_page.png` |
-| Reports page | `Report_Page.png` |
+**Login Page**
 
-### Backend, database, and API testing
+![ExpenseMate Login Page](screenshots/Login_page.png)
 
-| Screenshot | File |
-|---|---|
-| Backend terminal | `Backend.png` |
-| Frontend terminal | `Frontend.png` |
-| MongoDB Atlas | `MongoDB.png` |
-| Register API | `POST.png` |
-| Current user API | `Current_user(postman).png` |
-| Add transaction API | `transaction(Postman).png` |
-| Transactions list API | `transaction_list(postman).png` |
-| Add budget API | `Budget(postman).png` |
-| Budgets list API | `budget list(postman).png` |
-| Add savings goal API | `add_goal(postman).png` |
-| Report summary API | `report(postman).png` |
-| Update transaction API | `update_tranaction(postman).png` |
-| Delete transaction API | `delete_Transaction(postman).png` |
+**Sign Up Page**
 
-To display a screenshot inside this README, use a relative Markdown image path, for example:
+![ExpenseMate Sign Up Page](screenshots/SignUp_Page.png)
 
-```md
+**Dashboard**
+
 ![ExpenseMate Dashboard](screenshots/MainDashboard.png)
-```
+
+**Transactions Page**
+
+![ExpenseMate Transactions Page](screenshots/Transaction_page.png)
+
+**Budgets Page**
+
+![ExpenseMate Budgets Page](screenshots/Budgets_page.png)
+
+**Savings Goals Page**
+
+![ExpenseMate Goals Page](screenshots/Goals_page.png)
+
+**Reports Page**
+
+![ExpenseMate Reports Page](screenshots/Report_Page.png)
+
+### Backend, Database, and API Testing
+
+**Backend Terminal**
+
+![Backend Terminal](screenshots/Backend.png)
+
+**Frontend Terminal**
+
+![Frontend Terminal](screenshots/Frontend.png)
+
+**MongoDB Atlas**
+
+![MongoDB Atlas](screenshots/MongoDB.png)
+
+**Register API**
+
+![Register API](screenshots/POST.png)
+
+**Current User API**
+
+![Current User API](screenshots/Current_user(postman).png)
+
+**Add Transaction API**
+
+![Add Transaction API](screenshots/transaction(Postman).png)
+
+**Transactions List API**
+
+![Transactions List API](screenshots/transaction_list(postman).png)
+
+**Add Budget API**
+
+![Add Budget API](screenshots/Budget(postman).png)
+
+**Budgets List API**
+
+![Budgets List API](screenshots/budget%20list(postman).png)
+
+**Add Savings Goal API**
+
+![Add Savings Goal API](screenshots/add_goal(postman).png)
+
+**Report Summary API**
+
+![Report Summary API](screenshots/report(postman).png)
+
+**Update Transaction API**
+
+![Update Transaction API](screenshots/update_tranaction(postman).png)
+
+**Delete Transaction API**
+
+![Delete Transaction API](screenshots/delete_Transaction(postman).png)
 
 ## Security Notes
 
